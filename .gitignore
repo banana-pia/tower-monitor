@@ -1,0 +1,34 @@
+.DS_Store
+node_modules
+dist
+
+
+# local env files
+.env.local
+.env.*.local
+
+# Log files
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# Editor directories and files
+!.idea/icon.png
+.idea
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.sw?
+
+# lock files
+yarn.lock
+.vscode
+.history
+
+# 忽略 U3D 资源包，防止误提交到主分支
+u3d/
+# 如果有 U3D 安装包（如 u3d.rar），也一并忽略
+u3d.rar
+unity-resources/

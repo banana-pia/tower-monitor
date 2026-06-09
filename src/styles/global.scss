@@ -1,0 +1,119 @@
+// Global SCSS Variables
+:root {
+  --primary-bg: #0d1b3e;
+  --sidebar-bg: #0d1b3e;
+  --sidebar-width: 200px;
+  --header-height: 60px;
+  --primary-color: #1565d8;
+  --primary-light: #3b82f6;
+  --accent-color: #00d4ff;
+  --success-color: #22c55e;
+  --warning-color: #f59e0b;
+  --danger-color: #ef4444;
+  --text-primary: #1e293b;
+  --text-secondary: #64748b;
+  --text-muted: #94a3b8;
+  --border-color: #e2e8f0;
+  --card-bg: #ffffff;
+  --page-bg: #f1f5f9;
+  --sidebar-text: rgba(255,255,255,0.85);
+  --sidebar-text-muted: rgba(255,255,255,0.5);
+  --sidebar-active-bg: #1565d8;
+  --shadow-sm: 0 1px 3px rgba(0,0,0,0.08);
+  --shadow-md: 0 4px 12px rgba(0,0,0,0.1);
+  --shadow-lg: 0 8px 24px rgba(0,0,0,0.12);
+  --radius-sm: 6px;
+  --radius-md: 10px;
+  --radius-lg: 14px;
+}
+
+body {
+  font-family: 'PingFang SC', 'Microsoft YaHei', 'Helvetica Neue', sans-serif;
+  background: var(--page-bg);
+  color: var(--text-primary);
+  font-size: 14px;
+  line-height: 1.6;
+  -webkit-font-smoothing: antialiased;
+}
+
+// Element Plus overrides
+.el-button--primary {
+  --el-button-bg-color: var(--primary-color);
+  --el-button-border-color: var(--primary-color);
+  --el-button-hover-bg-color: var(--primary-light);
+  --el-button-hover-border-color: var(--primary-light);
+}
+
+.el-table {
+  --el-table-header-bg-color: #f8fafc;
+  --el-table-row-hover-bg-color: #f0f7ff;
+  --el-table-border-color: var(--border-color);
+  border-radius: var(--radius-md);
+  overflow: hidden;
+  box-sizing: border-box;
+  th.el-table__cell {
+    font-weight: 600;
+    color: var(--text-secondary);
+    font-size: 13px;
+  }
+}
+
+.el-pagination {
+  --el-pagination-button-color: var(--text-secondary);
+  --el-pagination-hover-color: var(--primary-color);
+}
+
+// Scrollbar styling
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+::-webkit-scrollbar-thumb {
+  background: #cbd5e1;
+  border-radius: 3px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: #94a3b8;
+}
+
+// Tag status styles
+.status-tag {
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+  padding: 2px 8px;
+  border-radius: 20px;
+  font-size: 12px;
+  font-weight: 500;
+
+  &.normal {
+    color: var(--success-color);
+    background: rgba(34, 197, 94, 0.1);
+  }
+  &.warning {
+    color: var(--warning-color);
+    background: rgba(245, 158, 11, 0.1);
+  }
+  &.error {
+    color: var(--danger-color);
+    background: rgba(239, 68, 68, 0.1);
+  }
+
+  .dot {
+    width: 6px;
+    height: 6px;
+    border-radius: 50%;
+    background: currentColor;
+  }
+}
+
+// Card component
+.monitor-card {
+  background: var(--card-bg);
+  border-radius: var(--radius-md);
+  box-shadow: var(--shadow-sm);
+  border: 1px solid var(--border-color);
+}
